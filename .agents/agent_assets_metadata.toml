@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "N-Hx9gGmNIxiqoB4gwXet"
+uri = "file://artifacts/pexly-mobile/assets/images/icon.png"
+type = "image"
+title = "pexly app icon"
